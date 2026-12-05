@@ -40,7 +40,6 @@ const ExampleSetup = () => {
         if (!globe) return;
 
         const controls = [
-            new control.EntityEditor(),
             new control.OrthoSwitcher(),
             new control.LayerSwitcher()
         ];
